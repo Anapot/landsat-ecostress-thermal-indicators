@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software package when using the thermal-indicator workflow."
-title: "RSASE: Reproducible Landsat–ECOSTRESS Thermal Indicators for Urban Areas"
+title: "Reproducible Landsat–ECOSTRESS Thermal Indicators for Urban Areas"
 authors:
   - family-names: "Potočnik Buhvald"
     given-names: Ana
