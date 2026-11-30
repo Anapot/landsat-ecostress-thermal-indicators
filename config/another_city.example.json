@@ -1,0 +1,31 @@
+{
+  "study_area": "Replace with your city",
+  "crs": "EPSG:32633",
+  "grid_resolution_m": 100,
+  "grid": "inputs/city_grid.gpkg",
+  "boundary": "inputs/city_boundary.gpkg",
+  "observation_inventory": "inputs/city_scene_inventory.csv",
+  "observations": "inputs/city_scene_cells.parquet",
+  "groups": [
+    "morning",
+    "afternoon"
+  ],
+  "timezone": "Europe/Ljubljana",
+  "local_time_groups": {
+    "morning": "07:00–11:59",
+    "afternoon": "12:00–17:59"
+  },
+  "support": 0.5,
+  "rank_fraction": 0.1,
+  "spatial_percentile": 0.9,
+  "temporal_percentile": 0.9,
+  "resampling": {
+    "sample_sizes": [
+      13,
+      15,
+      25
+    ],
+    "repetitions": 200,
+    "seed": 20261108
+  }
+}

@@ -1,0 +1,30 @@
+# Reproducibility report
+
+## Scope and sources
+
+This package preserves the original Ljubljana manuscript inventory of 174 scene records and 4,640,278 observed cell–scene pairs. It contains the common 100 m grid with 28,313 stable identifiers, EPSG:3794 and lower-left bounds (454200, 92800). The archived lattice includes 173 squares wholly outside the published municipal polygon. The verifier preserves that lattice and checks the archived observation masks rather than trimming cells or adding observations. Four evening-UTC ECOSTRESS records have a next-day Ljubljana civil date. Both calendar dates are retained, and the original year and time-group memberships are preserved.
+
+The [source register](metadata/source_file_provenance.csv) identifies original files, copied versus extracted inputs and original SHA-256 values. This includes the original Model 1A raster aggregation sources, archived input matrices and boosters, spatial fold outputs, indicator comparison sources, and the validated frozen transect. The [file manifest](metadata/file_manifest.csv) gives relative paths, sizes and SHA-256 hashes for the distributable directory structure and local-only inputs, excluding itself, generated outputs and environments. The input archive is a local rights-review candidate. The final manuscript file and external Google Earth panel were unavailable. The supplied manuscript mapping and identifiable project outputs determine the guide.
+
+## Verification boundaries
+
+| Component | Reproduction path |
+|---|---|
+| Satellite preprocessing | Screened scene-level mean and median LST and observational support are preserved. Read-only provenance audit and reference implementation text are bundled. Original clipped thermal rasters, raw archives, historical query logs and native commercial imagery are outside this package. |
+| TA, EA, HF and indicator complementarity | Recomputed from actual screened cell medians. All five canonical groups are checked against the original indicator table, upper-decile Jaccards, incremental counts and EA-only statistics. |
+| Robustness | Primary LOSO and LOYO plus 25/50/75% support by 5/10/15/20% rank scenarios are recalculated. Exact original sampled scene memberships are regenerated from seed 20261108. Per-draw classification results are reused by default and available for optional full recalculation. Clock-band LOYO and auxiliary threshold/tie outputs are archived where supplied. |
+| Modelling | Weighted Table 4 statistics recomputed from original OOF predictions and matched to archived block and fold membership. Original GAM coefficients reconstruct the two Figure 6 terms, and unweighted TreeSHAP importance ranks are recalculated from the archived summary. No fold fits, SHAP allocations or residual Moran statistics are regenerated in the standard run. |
+| Transect | Geometry, 48 cell intersections and original segment summaries are recomputed. The checks split the route at the archived section breaks before measuring intersections, which verifies weighting even for a potential boundary cell. Original cuts fall at cell transitions. The statistics reproduce from the profile and initially computed cell indicators. |
+| Figures | Standalone redraws and package-adapted renderers distinguish numerical reproduction, archived render inputs and copied comparison PDFs. Exact editorial assembly, layouts with original basemaps and the Google Earth panel require external assets. |
+
+Landsat morning TA differs by 10.97 °C between the predominantly impervious and park sections. HF is length-weighted mean and reproduces 0.000 in the park and 0.790 in the impervious section. The other TA contrasts reproduce 5.06, 9.21, 3.22 and 1.75 °C for ECOSTRESS morning, afternoon, evening and night. The city workflow implements the same indicator definitions with configurable percentiles and support. No fitted Ljubljana models are transferred to other cities.
+
+The project audit flagged ECOSTRESS coverage denominator differences, product iterations and a non-spatial hash holdout in the traceable historical dependence graphics. The original manuscript inventory stays fixed here. The verified spatial OOF SHAP alternative is labelled separately. Section and figure mappings are in [the manuscript guide](MANUSCRIPT_REPRODUCTION_GUIDE.md).
+
+## External User Readiness
+
+The package is designed to run without paths to the original project. The shipped assets start at the screened cell level. Researchers can independently recompute the indicators, complementarity, primary robustness analyses and transect statistics, and verify model outputs using archived predictions and fits. Raw-product-to-cell preprocessing, fresh GAM/LightGBM training, large diagnostics and exact editorial figures require additional assets or workflows. Before release, check data and derivative rights, confirm the final manuscript layout, resolve the intended ECOSTRESS inventory and product-iteration policy, and select the intended Figure 7 provenance. [Rights](THIRD_PARTY_LICENSES.md) · [Verified environment](metadata/verified_environment.txt)
+
+An isolated Windows Python 3.12 test environment installed the pinned direct dependencies from PyPI. A clean copy of the package, without pre-existing reproduced outputs, passed all five unit tests and completed `--all`. Individual `--check`, `--tables` and `--figures` runs also completed during local checks. A separate portability smoke test ran `--city` from a different working directory with four real Ljubljana scenes, a 40-cell grid and its own input configuration. This tests portability and data contracts. A genuine second city was not available for empirical validation.
+
+The five reference group counts, weighted model metrics, full-inventory indicator classifications, 174 primary LOSO comparisons, 37 annual EA-only LOYO results, all 60 common support/rank scenarios, and the original resample scene IDs were verified. The optional full per-repetition reclassification was not run as part of this verification. All 117 source-register hashes were rechecked against the original files after staging.

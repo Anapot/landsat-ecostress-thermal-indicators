@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software package when using the thermal-indicator workflow."
+title: "RSASE: Reproducible Landsat–ECOSTRESS Thermal Indicators for Urban Areas"
+authors:
+  - family-names: "Potočnik Buhvald"
+    given-names: Ana
+  - family-names: "Zavodnik Lamovšek"
+    given-names: Alma
+  - family-names: Oštir
+    given-names: Krištof
+type: software
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Reproducible workflow for quality-screened Landsat 8/9 and ECOSTRESS land-
+  surface temperature observations, 100 m spatial aggregation, and calculation
+  of Typical Anomaly (TA), Extreme Anomaly (EA), Hotspot Frequency (HF),
+  complementarity and robustness diagnostics. Land-cover and environmental
+  predictor modelling are outside the scope of this package.

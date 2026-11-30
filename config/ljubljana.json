@@ -1,0 +1,61 @@
+{
+  "study_area": "Municipality of Ljubljana",
+  "crs": "EPSG:3794",
+  "grid_resolution_m": 100,
+  "archived_cells_outside_boundary": 173,
+  "grid": "local_only/grid_100m_mol.gpkg",
+  "boundary": "local_only/Ljubljana_UE_AOI.geojson",
+  "observation_inventory": "data/01_satellite_observations/scene_inventory.csv",
+  "observation_directory": "data/01_satellite_observations",
+  "groups": {
+    "ecostress_morning": 47,
+    "landsat_morning": 62,
+    "ecostress_afternoon": 37,
+    "ecostress_evening": 15,
+    "ecostress_night": 13
+  },
+  "timezone": "Europe/Ljubljana",
+  "local_time_groups": {
+    "ecostress_morning": "07:00–11:59",
+    "landsat_morning": "07:00–11:59",
+    "ecostress_afternoon": "12:00–17:59",
+    "ecostress_evening": "18:00–21:59",
+    "ecostress_night": "22:00–06:59"
+  },
+  "support": 0.5,
+  "rank_fraction": 0.1,
+  "spatial_percentile": 0.9,
+  "temporal_percentile": 0.9,
+  "support_sensitivity": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "rank_sensitivity": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "resampling": {
+    "groups": [
+      "landsat_morning",
+      "ecostress_morning",
+      "ecostress_afternoon",
+      "ecostress_evening",
+      "ecostress_night"
+    ],
+    "repetitions": 200,
+    "sample_sizes": [
+      13,
+      15,
+      25
+    ],
+    "seed": 20261108
+  },
+  "spatial_cv": {
+    "folds": 5,
+    "block_m": 1000,
+    "buffer_m": 300
+  }
+}
