@@ -66,3 +66,7 @@ Use your own screened scene–cell median LST records, grid, boundary and scene-
 
 ## Copyright
 Copyright (c) 2026 University of Ljubljana, Faculty of Civil and Geodetic Engineering (UL FGG) and the authors
+
+## Citation
+Potočnik Buhvald, A., Zavodnik Lamovšek, A., & Oštir, K. (2026). Reproducible Landsat–ECOSTRESS Thermal Indicators for Urban Areas (Version v1.0.0) [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.24681286
