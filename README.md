@@ -63,3 +63,5 @@ python run_reproduction.py --city path/to/city_config.json
 Use your own screened scene–cell median LST records, grid, boundary and scene-group inventory. TA is the temporal median of anomalies relative to each scene's city-wide median. EA is the temporal upper percentile of those anomalies. HF is the fraction of observed scenes in which a cell meets the within-scene spatial percentile threshold. The separate exact-size indicator classification uses a configured rank fraction and a common observation-support domain.
 
 `data/` contains scientific inputs and reference tables, `local_only/` contains restricted or rights-pending geodata, model assets, and reference source text, `code/` contains the runnable modules, `config/` contains the modelled study settings, and `metadata/` contains manifests and provenance. Treat the whole package as local pending release review. [Sources](DATA_SOURCES.md) · [Dictionary](DATA_DICTIONARY.md) · [Rights](THIRD_PARTY_LICENSES.md).
+
+Copyright (c) 2026 University of Ljubljana, Faculty of Civil and Geodetic Engineering (UL FGG) and the authors
