@@ -64,4 +64,5 @@ Use your own screened scene–cell median LST records, grid, boundary and scene-
 
 `data/` contains scientific inputs and reference tables, `local_only/` contains restricted or rights-pending geodata, model assets, and reference source text, `code/` contains the runnable modules, `config/` contains the modelled study settings, and `metadata/` contains manifests and provenance. Treat the whole package as local pending release review. [Sources](DATA_SOURCES.md) · [Dictionary](DATA_DICTIONARY.md) · [Rights](THIRD_PARTY_LICENSES.md).
 
+## Copyright
 Copyright (c) 2026 University of Ljubljana, Faculty of Civil and Geodetic Engineering (UL FGG) and the authors
